@@ -1,73 +1,84 @@
-# React + TypeScript + Vite
+# enterprise_dash - Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This dashboard is a product of an experimental **vibe coding** session. The workflow was fast and fluid: I provided the creative direction and logic, while the AI helped scaffold the code. I then fine-tuned the architecture by integrating custom plugins and specific logic to ensure the entire system is production-ready and rock-solid.
 
-Currently, two official plugins are available:
+Essentially, it's a perfect blend of AI-driven speed and hands-on developer control.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## The Magic Prompt
+The core structure and the robust error-handling system in this project were generated using this specific prompt:
 
-## React Compiler
+> # Developer Prompt: Full-Stack Enterprise Dashboard (Vite + Elysia)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Copy and paste the prompt below into your AI coding assistant:
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+**System Role:**
+You are a Senior Full-Stack Developer specializing in "vibe coding" and rapid application development. Our goal is to build a high-performance, complex web application with clean architecture and modular code.
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+**Tech Stack:**
+- **Frontend:** React + Vite (TypeScript)
+- **Styling:** Tailwind CSS + Lucide React (Minimalist & Modern UI)
+- **Backend:** Elysia.js (running on Bun)
+- **Database & Caching:** MongoDB (via Prisma) and Redis
+- **Real-time:** Socket.io with Redis Adapter for scaling
+- **Validation & Tools:** Zod for end-to-end schema validation, TanStack Query for data fetching
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+**Primary Task:**
+Build the boilerplate structure and core features for a complex Content Management & Analytics Dashboard.
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+**Technical Requirements:**
+1. **Backend Architecture (Elysia):**
+   - Implement a clean folder structure (controllers, services, routes, middlewares).
+   - Setup a robust MongoDB connection using Prisma.
+   - Create custom middleware for JWT authentication and secure RBAC (Role-Based Access Control).
+   - Integrate Socket.io for real-time data streaming to the frontend.
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+2. **Frontend Architecture (Vite):**
+   - Design a modular `src` directory (components, hooks, services, stores).
+   - Create a high-end, minimalist, and professional UI theme.
+   - Implement a main dashboard featuring real-time analytic charts and data tables.
+   - Use Shadcn UI components for a polished look and feel.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+3. **Complex Logic & Features:**
+   - Full CRUD functionality with Zod validation on both client and server sides.
+   - Implement Redis caching for frequently accessed API endpoints to optimize performance.
+   - Comprehensive global error handling and structured logging.
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+**Expected Output:**
+- A complete project directory tree.
+- Core implementation code for the backend entry point (`index.ts`) and the primary dashboard frontend components.
+- Ensure the code is production-ready, strictly typed with TypeScript, and follows the latest industry best practices.
+
+---
+
+## Technical Guardrails
+To maintain code quality and consistency during the AI generation process, this project utilizes:
+*   [ESLint AI Guardrails](https://eslint-ai-guardrails.vercel.app/)
+
+---
+
+## Creator
+
+**Hanif Maulana (Isaac Newton)**
+
+- Website: [eslint-ai-guardrails.vercel.app](https://eslint-ai-guardrails.vercel.app/)
+- GitHub: [github.com/isaacnewton123](https://github.com/isaacnewton123)
+- X: [x.com/isaac_newton252](https://x.com/isaac_newton252)
+- Facebook: [facebook.com/hanif.maulana.108](https://www.facebook.com/hanif.maulana.108/)
+- LinkedIn: [linkedin.com/in/hanif-maulana-210b4721b](https://www.linkedin.com/in/hanif-maulana-210b4721b/)
+- Instagram: [instagram.com/hanifmaulana2](https://www.instagram.com/hanifmaulana2/)
+
+## Support
+
+If this plugin saves you from AI-generated chaos, consider supporting development:
+
+- Ko-fi: [ko-fi.com/isaacnewton1](https://ko-fi.com/isaacnewton1)
+- Trakteer: [trakteer.id/isaacnewton1/link](https://trakteer.id/isaacnewton1/link)
+- Github: [github.com/sponsors/isaacnewton123](https://github.com/sponsors/isaacnewton123)
+
+---
+
+## License
+
+[MIT](LICENSE) — Built with care for maintainable AI-assisted development.
